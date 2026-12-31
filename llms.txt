@@ -29,13 +29,15 @@
 - [Индекс отдела продаж](https://emberg.consulting/indeks-prodazh.html): что проверяет, пример результата, вопросы и ответы
 - [Построение отдела продаж](https://emberg.consulting/postroenie-otdela-prodazh.html): Апгрейд по неделям, кто что делает, оплата, сравнение с Реновацией
 - [ОС продаж](https://emberg.consulting/os-prodazh.html): живой пример, что видно, обычная и усиленная
-- [Кейсы](https://emberg.consulting/kejsy.html): база кейсов по нишам
+- [Кейсы](https://emberg.consulting/kejsy.html): кейсы по сферам
 - [Кейс онлайн-школы](https://emberg.consulting/kejs-onlajn-shkola.html): 30 броней на поток вместо 18-20
-- [Кейс ИИ-сервиса для юристов](https://emberg.consulting/kejs-servis-dlya-yuristov.html): 2-3 контракта в неделю вместо одного за всю историю
-- [Кейс застройщика вилл](https://emberg.consulting/kejs-zastrojshchik-vill.html): каждый Zoom кончается бронью или датой следующего шага
-- [Кейс выкупа авто](https://emberg.consulting/kejs-vykup-avto.html): 36 потерянных сделок за месяц нашли в одном чате
-- [Кейс агентства блогеров](https://emberg.consulting/kejs-agentstvo-blogerov.html): три роли вместо одного человека за 5 недель
-- [Кейс снабжения заводов](https://emberg.consulting/kejs-snabzhenie-zavodov.html): 33 этапа вместо знаний в головах
+- [Кейс B2B-сервиса по подписке](https://emberg.consulting/kejs-b2b-servis.html): 2-3 контракта в неделю вместо одного за всю историю
+- [Кейс продажи авто под заказ](https://emberg.consulting/kejs-avto-pod-zakaz.html): конверсия из заявки в покупку выросла с 2% до 4%
+- [Кейс застройщика](https://emberg.consulting/kejs-nedvizhimost.html): каждый Zoom кончается бронью или датой следующего шага
+- [Кейс B2B маркетингового агентства](https://emberg.consulting/kejs-b2b-agentstvo.html): три роли вместо одного человека за 5 недель
+- [Кейс продажи авто](https://emberg.consulting/kejs-prodazha-avto.html): 36 потерянных сделок за месяц нашли в одном чате
+- [Кейс туристической компании](https://emberg.consulting/kejs-turizm.html): нашли, где пропадали заявки, и собрали три воронки
+- [Кейс B2B-поставщика](https://emberg.consulting/kejs-b2b-postavki.html): 33 этапа вместо знаний в головах
 - [Матчасть](https://emberg.consulting/stati.html): статьи и исследования про отдел продаж
 - [Какую CRM выбрать отделу продаж в 2027](https://emberg.consulting/kakuyu-crm-vybrat.html): сравнение 11 CRM в России, цена на отдел из 3, 5, 10 и 20 человек, доплаты, слабые места, вопросы продавцу
 
