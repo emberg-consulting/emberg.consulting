@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Манасарян;Эмберг;;;
+FN:Эмберг Манасарян
+ORG:Эмберг.Консалтинг
+TITLE:Строит современные отделы продаж
+EMAIL;TYPE=WORK:emberg.work@mail.ru
+URL:https://emberg.consulting
+X-SOCIALPROFILE;TYPE=telegram:https://t.me/emberg_consulting
+NOTE:Telegram: @emberg_consulting
+END:VCARD
